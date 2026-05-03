@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoWash - Pricing Plans</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --blue: #1A6EFF;
+            --blue-dark: #1455CC;
+            --blue-light: #EEF3FF;
+            --dark: #0D0D0D;
+            --dark-2: #1A1A1A;
+            --gray: #6B7280;
+            --gray-light: #F4F6FA;
+            --white: #FFFFFF;
+            --border: #E5E9F0;
+            --shadow: 0 4px 24px rgba(26,110,255,0.10);
+            --shadow-lg: 0 8px 40px rgba(26,110,255,0.18);
+        }
+
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Barlow', sans-serif; color: var(--dark); background: var(--white); font-size: 16px; line-height: 1.6; }
+
+        /* ─── HEADER ─── */
+        header {
+            position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .header-inner {
+            max-width: 1200px; margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 24px; height: 72px;
+        }
+        .logo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 32px; letter-spacing: 2px;
+            color: var(--dark); text-decoration: none;
+        }
+        .logo span { color: var(--blue); }
+
+        nav { display: flex; align-items: center; gap: 4px; }
+        nav a {
+            font-size: 14px; font-weight: 600; color: var(--dark);
+            text-decoration: none; padding: 6px 12px; border-radius: 6px;
+            transition: color 0.2s, background 0.2s; letter-spacing: 0.3px;
+        }
+        nav a:hover { color: var(--blue); background: var(--blue-light); }
+        nav a.active { color: var(--blue); }
+
+        .btn-book {
+            margin-left: 12px;
+            background: var(--blue); color: var(--white);
+            border: none; padding: 10px 22px; border-radius: 8px;
+            font-family: 'Barlow', sans-serif; font-size: 14px; font-weight: 700;
+            cursor: pointer; text-decoration: none; letter-spacing: 0.5px;
+            transition: background 0.2s, transform 0.15s; display: inline-block;
+        }
+        .btn-book:hover { background: var(--blue-dark); transform: scale(1.02); }
+
+        .nav-toggle { display: none; background: none; border: none; font-size: 22px; cursor: pointer; color: var(--dark); }
+
+        /* ─── HERO BANNER ─── */
+        .hero {
+            margin-top: 72px; position: relative; min-height: 400px;
+            display: flex; align-items: center;
+            background: linear-gradient(135deg, #0D0D0D 0%, #1A2540 100%); overflow: hidden;
+        }
+        .hero-bg {
+            position: absolute; inset: 0;
+            background: url('img/carousel-1.jpg') center/cover no-repeat; opacity: 0.30;
+        }
+        .hero-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(90deg, rgba(13,13,13,0.88) 40%, rgba(13,13,13,0.45) 100%);
+        }
+        .hero-content {
+            position: relative; z-index: 2;
+            max-width: 1200px; width: 100%; margin: 0 auto; padding: 80px 24px;
+            display: flex; flex-direction: column; align-items: flex-start;
+        }
+        .hero-label {
+            font-size: 13px; font-weight: 700; letter-spacing: 3px;
+            color: var(--blue); text-transform: uppercase; margin-bottom: 16px; display: block;
+        }
+        .hero h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(46px, 6vw, 76px);
+            line-height: 1; color: var(--white); letter-spacing: 2px; margin-bottom: 16px;
+        }
+        .hero h1 em { color: var(--blue); font-style: normal; }
+        .hero p {
+            font-size: 17px; color: rgba(255,255,255,0.78);
+            max-width: 480px; line-height: 1.7;
+        }
+
+        /* ─── SHARED ─── */
+        section { padding: 80px 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .section-label {
+            font-size: 13px; font-weight: 700; letter-spacing: 3px;
+            color: var(--blue); text-transform: uppercase; margin-bottom: 12px; display: block;
+        }
+        .section-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(32px, 4vw, 46px); letter-spacing: 1.5px;
+            color: var(--dark); line-height: 1.1;
+        }
+        .section-header { margin-bottom: 52px; }
+        .section-header.center { text-align: center; }
+        .section-sub {
+            font-size: 16px; color: var(--gray); margin-top: 14px; max-width: 540px;
+        }
+        .section-header.center .section-sub { margin: 14px auto 0; }
+
+        /* ─── PRICING ─── */
+        .pricing { background: var(--gray-light); }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            align-items: start;
+        }
+
+        .price-card {
+            background: var(--white);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            overflow: hidden;
+            transition: box-shadow 0.3s, transform 0.3s;
+            display: flex; flex-direction: column;
+        }
+        .price-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-6px);
+        }
+        .price-card.featured {
+            border: 2px solid var(--blue);
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-8px);
+        }
+        .price-card.featured:hover { transform: translateY(-14px); }
+
+        /* Badge */
+        .price-badge {
+            background: var(--blue);
+            color: var(--white);
+            font-size: 12px; font-weight: 700; letter-spacing: 2px;
+            text-transform: uppercase;
+            text-align: center; padding: 8px 0;
+        }
+        .price-badge-hidden {
+            padding: 8px 0; background: transparent;
+        }
+
+        .price-header {
+            padding: 36px 32px 28px;
+            border-bottom: 1px solid var(--border);
+        }
+        .price-tier {
+            font-size: 12px; font-weight: 700; letter-spacing: 3px;
+            text-transform: uppercase; color: var(--blue); margin-bottom: 10px;
+        }
+        .price-name {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 34px; letter-spacing: 1px; color: var(--dark); margin-bottom: 14px;
+        }
+        .price-amount {
+            display: flex; align-items: baseline; gap: 4px;
+        }
+        .price-currency {
+            font-size: 18px; font-weight: 700; color: var(--gray);
+        }
+        .price-value {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 58px; letter-spacing: 1px; color: var(--dark); line-height: 1;
+        }
+        .price-card.featured .price-value { color: var(--blue); }
+        .price-desc {
+            font-size: 14px; color: var(--gray); margin-top: 12px; line-height: 1.6;
+        }
+
+        /* Features */
+        .price-features {
+            padding: 28px 32px;
+            flex: 1; display: flex; flex-direction: column; gap: 0;
+        }
+        .price-features h4 {
+            font-size: 12px; font-weight: 700; letter-spacing: 2px;
+            text-transform: uppercase; color: var(--gray);
+            margin-bottom: 18px;
+        }
+        .feature-row {
+            display: flex; align-items: center; gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 14px; font-weight: 500; color: var(--dark);
+        }
+        .feature-row:last-of-type { border-bottom: none; }
+        .feature-check {
+            width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 11px;
+        }
+        .feature-check.yes {
+            background: var(--blue-light); color: var(--blue);
+        }
+        .feature-check.no {
+            background: #F3F4F6; color: #D1D5DB;
+        }
+        .feature-row.unavailable { color: var(--gray); }
+
+        /* CTA */
+        .price-footer { padding: 0 32px 36px; }
+        .btn-price-primary {
+            display: block; width: 100%;
+            background: var(--blue); color: var(--white);
+            border: none; padding: 14px; border-radius: 8px;
+            font-family: 'Barlow', sans-serif; font-size: 15px; font-weight: 700;
+            cursor: pointer; text-decoration: none; text-align: center;
+            letter-spacing: 0.5px;
+            transition: background 0.2s, transform 0.15s;
+        }
+        .btn-price-primary:hover { background: var(--blue-dark); transform: scale(1.02); }
+        .btn-price-outline {
+            display: block; width: 100%;
+            background: transparent; color: var(--blue);
+            border: 2px solid var(--blue); padding: 12px; border-radius: 8px;
+            font-family: 'Barlow', sans-serif; font-size: 15px; font-weight: 700;
+            cursor: pointer; text-decoration: none; text-align: center;
+            letter-spacing: 0.5px;
+            transition: background 0.2s, color 0.2s, transform 0.15s;
+        }
+        .btn-price-outline:hover { background: var(--blue); color: var(--white); transform: scale(1.02); }
+
+        /* ─── COMPARISON TABLE ─── */
+        .comparison { background: var(--white); }
+        .comparison-table-wrap { overflow-x: auto; }
+        .comparison-table {
+            width: 100%; border-collapse: collapse;
+            font-size: 15px;
+        }
+        .comparison-table thead th {
+            padding: 18px 24px; font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 1.5px; font-size: 20px;
+            border-bottom: 2px solid var(--border);
+            text-align: center;
+        }
+        .comparison-table thead th:first-child { text-align: left; font-family: 'Barlow', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gray); }
+        .comparison-table thead th.highlight { color: var(--blue); }
+        .comparison-table tbody tr { border-bottom: 1px solid var(--border); transition: background 0.15s; }
+        .comparison-table tbody tr:hover { background: var(--gray-light); }
+        .comparison-table tbody td {
+            padding: 16px 24px; text-align: center; color: var(--gray);
+        }
+        .comparison-table tbody td:first-child {
+            text-align: left; color: var(--dark); font-weight: 600; font-size: 15px;
+        }
+        .comparison-table tbody td i.fa-check { color: var(--blue); font-size: 16px; }
+        .comparison-table tbody td i.fa-minus { color: #D1D5DB; font-size: 14px; }
+        .price-row td { font-weight: 700 !important; font-size: 17px !important; color: var(--dark) !important; }
+        .price-row td:not(:first-child) { color: var(--blue) !important; font-family: 'Bebas Neue', sans-serif; font-size: 22px !important; letter-spacing: 1px; }
+        .comparison-table tfoot td { padding: 20px 24px; text-align: center; }
+        .comparison-table tfoot td:first-child { text-align: left; }
+
+        /* ─── FAQ ─── */
+        .faq { background: var(--gray-light); }
+        .faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+        .faq-item {
+            background: var(--white); border-radius: 12px; padding: 28px;
+            border: 1px solid var(--border);
+        }
+        .faq-item h4 {
+            font-size: 16px; font-weight: 700; color: var(--dark); margin-bottom: 10px;
+            display: flex; align-items: flex-start; gap: 10px;
+        }
+        .faq-item h4 i { color: var(--blue); font-size: 15px; margin-top: 2px; flex-shrink: 0; }
+        .faq-item p { font-size: 14px; color: var(--gray); line-height: 1.7; }
+
+        /* ─── CTA BANNER ─── */
+        .cta-banner { background: linear-gradient(135deg, var(--blue) 0%, #0A4ACC 100%); padding: 72px 0; }
+        .cta-inner {
+            max-width: 1200px; margin: 0 auto; padding: 0 24px;
+            display: flex; align-items: center; justify-content: space-between;
+            gap: 32px; flex-wrap: wrap;
+        }
+        .cta-text h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(30px, 4vw, 46px); color: var(--white);
+            letter-spacing: 1.5px; margin-bottom: 8px;
+        }
+        .cta-text p { color: rgba(255,255,255,0.80); font-size: 16px; }
+        .btn-cta-white {
+            background: var(--white); color: var(--blue); padding: 15px 36px; border-radius: 8px;
+            font-weight: 700; font-size: 16px; text-decoration: none;
+            transition: transform 0.15s, box-shadow 0.2s; display: inline-block; white-space: nowrap;
+        }
+        .btn-cta-white:hover { transform: scale(1.03); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+
+        /* ─── FOOTER ─── */
+        footer { background: var(--dark-2); padding: 64px 0 0; color: rgba(255,255,255,0.75); }
+        .footer-grid {
+            display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 48px; padding-bottom: 56px;
+        }
+        .footer-logo {
+            font-family: 'Bebas Neue', sans-serif; font-size: 30px;
+            color: var(--white); letter-spacing: 2px; text-decoration: none;
+            display: inline-block; margin-bottom: 14px;
+        }
+        .footer-logo span { color: var(--blue); }
+        .footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+        .social-links { display: flex; gap: 10px; }
+        .social-links a {
+            width: 36px; height: 36px; border-radius: 8px;
+            background: rgba(255,255,255,0.08);
+            display: flex; align-items: center; justify-content: center;
+            color: rgba(255,255,255,0.7); font-size: 14px; text-decoration: none;
+            transition: background 0.2s, color 0.2s;
+        }
+        .social-links a:hover { background: var(--blue); color: var(--white); }
+        .footer-col h4 {
+            font-size: 15px; font-weight: 700; color: var(--white);
+            margin-bottom: 20px; letter-spacing: 0.5px;
+        }
+        .footer-links { display: flex; flex-direction: column; gap: 10px; }
+        .footer-links a {
+            font-size: 14px; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s;
+        }
+        .footer-links a:hover { color: var(--blue); }
+        .footer-contact-list { display: flex; flex-direction: column; gap: 12px; }
+        .footer-contact-list li {
+            display: flex; gap: 10px; align-items: flex-start; font-size: 14px; list-style: none;
+        }
+        .footer-contact-list i { color: var(--blue); margin-top: 3px; flex-shrink: 0; }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding: 18px 0; text-align: center;
+            font-size: 13px; color: rgba(255,255,255,0.4);
+        }
+        .footer-bottom a { color: rgba(255,255,255,0.55); text-decoration: none; }
+        .footer-bottom a:hover { color: var(--blue); }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 1024px) {
+            .pricing-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
+            .price-card.featured { transform: none; }
+            .faq-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 36px; }
+        }
+        @media (max-width: 768px) {
+            nav { display: none; }
+            nav.open {
+                display: flex; flex-direction: column; align-items: flex-start;
+                position: absolute; top: 72px; left: 0; width: 100%;
+                background: var(--white); border-bottom: 1px solid var(--border);
+                padding: 16px 24px; gap: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+            }
+            .nav-toggle { display: block; }
+            .btn-book { display: none; }
+            nav.open .btn-book { display: inline-block; }
+            .cta-inner { flex-direction: column; text-align: center; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+        }
+    </style> -->
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header>
+    <div class="header-inner">
+        <a href="index.html" class="logo">Auto<span>Wash</span></a>
+        <button class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Toggle navigation">
+            <i class="fa fa-bars"></i>
+        </button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="location.html">Locations</a>
+            <a href="price.html" class="active">Pricing</a>
+            <a href="service.html">Services</a>
+            <a href="testimonial.html">Testimonials</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+            <!-- <a href="contact.html" class="btn-book">Book Now</a> -->
+        </nav>
+    </div>
+</header>
+
+<!-- ─── HERO BANNER ─── -->
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <span class="hero-label">Transparent Pricing</span>
+        <h1>Simple Plans,<br><em>Outstanding</em> Results</h1>
+        <p>Choose the right wash package for your vehicle. No hidden fees — just honest pricing and professional service every time.</p>
+    </div>
+</section>
+
+<!-- ─── PRICING CARDS ─── -->
+<section class="pricing">
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">Our Packages</span>
+            <h2 class="section-title">Choose Your Wash Package</h2>
+            <p class="section-sub">All packages use eco-friendly, vehicle-safe products with guaranteed results.</p>
+        </div>
+
+        <div class="pricing-grid">
+
+            <!-- BASIC -->
+            <div class="price-card">
+                <div class="price-badge-hidden"></div>
+                <div class="price-header">
+                    <div class="price-tier">Basic</div>
+                    <div class="price-name">Basic Wash</div>
+                    <div class="price-amount">
+                        <span class="price-currency">PKR</span>
+                        <span class="price-value">500</span>
+                    </div>
+                    <p class="price-desc">A quick, effective exterior clean that gets your car looking fresh in no time.</p>
+                </div>
+                <div class="price-features">
+                    <h4>What's Included</h4>
+                    <div class="feature-row">
+                        <span class="feature-check yes"><i class="fa fa-check"></i></span>
+                        Exterior Wash
+                    </div>
+                    <div class="feature-row unavailable">
+                        <span class="feature-check no"><i class="fa fa-minus"></i></span>
+                        Interior Vacuum
+                    </div>
+                    <div class="feature-row unavailable">
+                        <span class="feature-check no"><i class="fa fa-minus"></i></span>
+                        Full Detail
+                    </div>
+                    <div class="feature-row unavailable">
+                        <span class="feature-check no"><i class="fa fa-minus"></i></span>
+                        Engine Cleaning
+                    </div>
+                    <div class="feature-row unavailable">
+                        <span class="feature-check no"><i class="fa fa-minus"></i></span>
+                        Tyre Shine
+                    </div>
+                </div>
+                <div class="price-footer">
+                    <a href="contact.html" class="btn-price-outline">Get Started</a>
+                </div>
+            </div>
+
+            <!-- STANDARD (featured) -->
+            <div class="price-card featured">
+                <div class="price-badge">Most Popular</div>
+                <div class="price-header">
+                    <div class="price-tier">Standard</div>
+                    <div class="price-name">Standard Wash</div>
+                    <div class="price-amount">
+                        <span class="price-currency">PKR</span>
+                        <span class="price-value">1,000</span>
+                    </div>
+                    <p class="price-desc">Interior and exterior care for a thorough clean inside and out.</p>
+                </div>
+                <div class="price-features">
+                    <h4>What's Included</h4>
+                    <div class="feature-row">
+                        <span class="feature-check yes"><i class="fa fa-check"></i></span>
+                        Exterior Wash
+                    </div>
+                    <div class="feature-row">
+                        <span class="feature-check yes"><i class="fa fa-check"></i></span>
+                        Interior Vacuum
+                    </div>
+                    <div class="feature-row unavailable">
+                        <span class="feature-check no"><i class="fa fa-minus"></i></span>
+                        Full Detail
+                    </div>
+                    <div class="feature-row unavailable">
+                        <span class="feature-check no"><i class="fa fa-minus"></i></span>
+                        Engine Cleaning
+                    </div>
+                    <div class="feature-row unavailable">
+                        <span class="feature-check no"><i class="fa fa-minus"></i></span>
+                        Tyre Shine
+                    </div>
+                </div>
+                <div class="price-footer">
+                    <a href="contact.html" class="btn-price-primary">Get Started</a>
+                </div>
+            </div>
+
+            <!-- PREMIUM -->
+            <div class="price-card">
+                <div class="price-badge-hidden"></div>
+                <div class="price-header">
+                    <div class="price-tier">Premium</div>
+                    <div class="price-name">Premium Wash</div>
+                    <div class="price-amount">
+                        <span class="price-currency">PKR</span>
+                        <span class="price-value">2,000</span>
+                    </div>
+                    <p class="price-desc">The full AutoWash experience — every service included for a showroom finish.</p>
+                </div>
+                <div class="price-features">
+                    <h4>What's Included</h4>
+                    <div class="feature-row">
+                        <span class="feature-check yes"><i class="fa fa-check"></i></span>
+                        Exterior Wash
+                    </div>
+                    <div class="feature-row">
+                        <span class="feature-check yes"><i class="fa fa-check"></i></span>
+                        Interior Vacuum
+                    </div>
+                    <div class="feature-row">
+                        <span class="feature-check yes"><i class="fa fa-check"></i></span>
+                        Full Detail
+                    </div>
+                    <div class="feature-row">
+                        <span class="feature-check yes"><i class="fa fa-check"></i></span>
+                        Engine Cleaning
+                    </div>
+                    <div class="feature-row">
+                        <span class="feature-check yes"><i class="fa fa-check"></i></span>
+                        Tyre Shine
+                    </div>
+                </div>
+                <div class="price-footer">
+                    <a href="contact.html" class="btn-price-outline">Get Started</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ─── COMPARISON TABLE ─── -->
+<section class="comparison">
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">Side By Side</span>
+            <h2 class="section-title">Full Feature Comparison</h2>
+        </div>
+        <div class="comparison-table-wrap">
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Basic</th>
+                        <th class="highlight">Standard</th>
+                        <th>Premium</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Exterior Wash</td>
+                        <td><i class="fa fa-check"></i></td>
+                        <td><i class="fa fa-check"></i></td>
+                        <td><i class="fa fa-check"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Interior Vacuum</td>
+                        <td><i class="fa fa-minus"></i></td>
+                        <td><i class="fa fa-check"></i></td>
+                        <td><i class="fa fa-check"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Full Detail</td>
+                        <td><i class="fa fa-minus"></i></td>
+                        <td><i class="fa fa-minus"></i></td>
+                        <td><i class="fa fa-check"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Engine Cleaning</td>
+                        <td><i class="fa fa-minus"></i></td>
+                        <td><i class="fa fa-minus"></i></td>
+                        <td><i class="fa fa-check"></i></td>
+                    </tr>
+                    <tr>
+                        <td>Tyre Shine</td>
+                        <td><i class="fa fa-minus"></i></td>
+                        <td><i class="fa fa-minus"></i></td>
+                        <td><i class="fa fa-check"></i></td>
+                    </tr>
+                    <tr class="price-row">
+                        <td>Price</td>
+                        <td>PKR 500</td>
+                        <td>PKR 1,000</td>
+                        <td>PKR 2,000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td></td>
+                        <td><a href="contact.html" class="btn-price-outline" style="width:auto;display:inline-block;padding:10px 24px;font-size:13px;">Choose Basic</a></td>
+                        <td><a href="contact.html" class="btn-price-primary" style="width:auto;display:inline-block;padding:10px 24px;font-size:13px;">Choose Standard</a></td>
+                        <td><a href="contact.html" class="btn-price-outline" style="width:auto;display:inline-block;padding:10px 24px;font-size:13px;">Choose Premium</a></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ─── FAQ ─── -->
+<section class="faq">
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">Common Questions</span>
+            <h2 class="section-title">Pricing FAQs</h2>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h4><i class="fa fa-circle-question"></i> Can I upgrade my package on the day?</h4>
+                <p>Absolutely. You can upgrade to a higher tier at any of our branches. Just let our team know before the service begins and we'll adjust accordingly.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fa fa-circle-question"></i> Are prices the same at all locations?</h4>
+                <p>Yes, our pricing is standardized across all AutoWash service stations so you get the same great value wherever you visit us.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fa fa-circle-question"></i> Do you offer discounts for fleets?</h4>
+                <p>We do offer special rates for fleet operators and commercial vehicle owners. Please contact us directly to discuss a customized plan for your fleet.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fa fa-circle-question"></i> How long does each service take?</h4>
+                <p>Basic takes around 20–30 minutes. Standard is typically 45–60 minutes. Premium, including full detailing and engine cleaning, takes approximately 90–120 minutes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ─── CTA BANNER ─── -->
+<div class="cta-banner">
+    <div class="cta-inner">
+        <div class="cta-text">
+            <h2>Book Your Wash Today</h2>
+            <p>Give your car the care it deserves. Visit us at any of our 25+ service points across the city.</p>
+        </div>
+        <a href="contact.html" class="btn-cta-white">Book Now &rarr;</a>
+    </div>
+</div>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">Auto<span>Wash</span></a>
+                <p class="footer-desc">Pakistan's trusted car wash and detailing service. Professional care for every vehicle, at every visit.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="location.html">Locations</a>
+                    <a href="price.html">Pricing</a>
+                    <a href="service.html">Services</a>
+                    <a href="testimonial.html">Testimonials</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fa fa-map-marker-alt"></i>Head Office, Bahria Town Phase 7, Rawalpindi, Pakistan</li>
+                    <li><i class="fa fa-phone-alt"></i>+92 345 67890</li>
+                    <li><i class="fa fa-envelope"></i>contact@autowash.com</li>
+                    <li><i class="fa fa-clock"></i>Mon – Sat: 8:00 AM – 9:00 PM</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our Branches</h4>
+                <div class="footer-links">
+                    <a href="location.html">Saddar Branch — Rawalpindi</a>
+                    <a href="location.html">Bahria Town — Phase 7</a>
+                    <a href="location.html">DHA Phase 2 — Islamabad</a>
+                    <a href="location.html">Commercial Market — Rawalpindi</a>
+                    <a href="location.html">View All Branches &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="container">
+            &copy; 2026 AutoWash. All rights reserved. &nbsp;|&nbsp;
+            <a href="#">Privacy Policy</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

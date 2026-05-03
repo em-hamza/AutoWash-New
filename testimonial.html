@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials - AutoWash</title>
+    <meta name="description" content="See what AutoWash customers have to say about our professional car wash and detailing services.">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --blue: #1A6EFF;
+            --blue-dark: #1455CC;
+            --blue-light: #EEF3FF;
+            --dark: #0D0D0D;
+            --dark-2: #1A1A1A;
+            --gray: #6B7280;
+            --gray-light: #F4F6FA;
+            --white: #FFFFFF;
+            --border: #E5E9F0;
+            --gold: #F59E0B;
+            --shadow: 0 4px 24px rgba(26,110,255,0.10);
+            --shadow-lg: 0 8px 40px rgba(26,110,255,0.18);
+        }
+
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Barlow', sans-serif; color: var(--dark); background: var(--white); font-size: 16px; line-height: 1.6; }
+
+        /* ── HEADER ── */
+        header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: var(--white); border-bottom: 1px solid var(--border); box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+        .header-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; height: 72px; }
+        .logo { font-family: 'Bebas Neue', sans-serif; font-size: 32px; letter-spacing: 2px; color: var(--dark); text-decoration: none; }
+        .logo span { color: var(--blue); }
+        nav { display: flex; align-items: center; gap: 4px; }
+        nav a { font-size: 14px; font-weight: 600; color: var(--dark); text-decoration: none; padding: 6px 12px; border-radius: 6px; transition: color 0.2s, background 0.2s; letter-spacing: 0.3px; }
+        nav a:hover { color: var(--blue); background: var(--blue-light); }
+        nav a.active { color: var(--blue); }
+        .btn-book { margin-left: 12px; background: var(--blue); color: var(--white); border: none; padding: 10px 22px; border-radius: 8px; font-family: 'Barlow', sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; text-decoration: none; letter-spacing: 0.5px; transition: background 0.2s, transform 0.15s; display: inline-block; }
+        .btn-book:hover { background: var(--blue-dark); transform: scale(1.02); }
+        .nav-toggle { display: none; background: none; border: none; font-size: 22px; cursor: pointer; color: var(--dark); }
+
+        /* ── HERO BANNER ── */
+        .page-hero { margin-top: 72px; position: relative; min-height: 400px; display: flex; align-items: center; background: linear-gradient(135deg, #0D0D0D 0%, #1A2540 100%); overflow: hidden; }
+        .page-hero-bg { position: absolute; inset: 0; background: url('img/carousel-1.jpg') center/cover no-repeat; opacity: 0.28; }
+        .page-hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(13,13,13,0.88) 40%, rgba(13,13,13,0.45) 100%); }
+        .page-hero-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 72px 24px; }
+        .breadcrumb-trail { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+        .breadcrumb-trail a { font-size: 13px; color: rgba(255,255,255,0.55); text-decoration: none; transition: color 0.2s; }
+        .breadcrumb-trail a:hover { color: var(--blue); }
+        .breadcrumb-trail span { font-size: 13px; color: rgba(255,255,255,0.35); }
+        .breadcrumb-trail .current { font-size: 13px; color: var(--blue); font-weight: 600; }
+        .page-hero h1 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(42px, 6vw, 72px); letter-spacing: 2px; color: var(--white); line-height: 1; margin-bottom: 16px; }
+        .page-hero p { font-size: 17px; color: rgba(255,255,255,0.75); max-width: 520px; line-height: 1.7; }
+
+        /* ── SHARED ── */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .section-label { font-size: 13px; font-weight: 700; letter-spacing: 3px; color: var(--blue); text-transform: uppercase; margin-bottom: 12px; display: block; }
+        .section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(30px, 4vw, 44px); letter-spacing: 1.5px; color: var(--dark); line-height: 1.1; }
+
+        /* ── FEATURED QUOTE BANNER ── */
+        .featured-quote {
+            background: linear-gradient(135deg, var(--blue) 0%, #0A4ACC 100%);
+            padding: 64px 0;
+        }
+        .featured-quote-inner {
+            max-width: 860px; margin: 0 auto; padding: 0 24px;
+            text-align: center; display: flex; flex-direction: column; align-items: center; gap: 20px;
+        }
+        .quote-mark { font-size: 72px; line-height: 0.6; color: rgba(255,255,255,0.25); font-family: Georgia, serif; }
+        .featured-quote blockquote { font-size: clamp(18px, 2.5vw, 24px); font-style: italic; color: var(--white); line-height: 1.65; font-weight: 500; }
+        .featured-attribution { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+        .featured-attribution .name { font-size: 16px; font-weight: 700; color: var(--white); }
+        .featured-attribution .role { font-size: 13px; color: rgba(255,255,255,0.65); }
+        .featured-stars { color: var(--gold); font-size: 18px; letter-spacing: 3px; }
+
+        /* ── STATS STRIP ── */
+        .stats-strip { background: var(--gray-light); padding: 40px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .stats-row { display: flex; align-items: center; justify-content: center; gap: 0; flex-wrap: wrap; }
+        .stat-item { flex: 1; min-width: 160px; text-align: center; padding: 16px 24px; }
+        .stat-item + .stat-item { border-left: 1px solid var(--border); }
+        .stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 44px; letter-spacing: 1px; color: var(--blue); line-height: 1; }
+        .stat-label { font-size: 14px; color: var(--gray); margin-top: 4px; font-weight: 500; }
+
+        /* ── REVIEWS GRID ── */
+        .reviews-section { padding: 80px 0; background: var(--white); }
+        .section-header { margin-bottom: 52px; }
+        .section-header.center { text-align: center; }
+        .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+        .review-card {
+            background: var(--white); border-radius: 14px; padding: 32px 28px;
+            border: 1px solid var(--border);
+            display: flex; flex-direction: column; gap: 16px;
+            transition: box-shadow 0.25s, transform 0.25s;
+            position: relative;
+        }
+        .review-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+
+        /* Accent line on hover */
+        .review-card::after {
+            content: ''; position: absolute; bottom: 0; left: 28px; right: 28px;
+            height: 3px; background: var(--blue); border-radius: 2px;
+            transform: scaleX(0); transform-origin: left; transition: transform 0.3s;
+        }
+        .review-card:hover::after { transform: scaleX(1); }
+
+        .review-stars { display: flex; gap: 3px; }
+        .review-stars i { font-size: 14px; color: var(--gold); }
+        .review-stars i.empty { color: var(--border); }
+
+        .review-text { font-style: italic; color: var(--gray); font-size: 15px; line-height: 1.75; flex: 1; }
+
+        .review-meta { display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid var(--border); }
+        .review-avatar {
+            width: 46px; height: 46px; border-radius: 50%;
+            background: var(--blue-light);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 18px; font-weight: 700; color: var(--blue);
+            flex-shrink: 0; overflow: hidden;
+        }
+        .review-avatar img { width: 100%; height: 100%; object-fit: cover; }
+        .review-info strong { font-size: 15px; font-weight: 700; color: var(--dark); display: block; }
+        .review-info span { font-size: 13px; color: var(--gray); }
+
+        /* Service tag */
+        .service-tag {
+            display: inline-flex; align-items: center; gap: 5px;
+            background: var(--blue-light); color: var(--blue);
+            font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+            padding: 3px 9px; border-radius: 20px; width: fit-content;
+        }
+
+        /* ── CTA BANNER ── */
+        .cta-banner { background: linear-gradient(135deg, var(--dark) 0%, #1A2540 100%); padding: 72px 0; }
+        .cta-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+        .cta-text h2 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(30px, 4vw, 46px); color: var(--white); letter-spacing: 1.5px; margin-bottom: 8px; }
+        .cta-text p { color: rgba(255,255,255,0.70); font-size: 16px; }
+        .btn-cta-blue { background: var(--blue); color: var(--white); padding: 15px 36px; border-radius: 8px; font-weight: 700; font-size: 16px; text-decoration: none; transition: background 0.2s, transform 0.15s; display: inline-block; white-space: nowrap; }
+        .btn-cta-blue:hover { background: var(--blue-dark); transform: scale(1.02); }
+
+        /* ── FOOTER ── */
+        footer { background: var(--dark-2); padding: 64px 0 0; color: rgba(255,255,255,0.75); }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 48px; padding-bottom: 56px; }
+        .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 30px; color: var(--white); letter-spacing: 2px; text-decoration: none; display: inline-block; margin-bottom: 14px; }
+        .footer-logo span { color: var(--blue); }
+        .footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+        .social-links { display: flex; gap: 10px; }
+        .social-links a { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.7); font-size: 14px; text-decoration: none; transition: background 0.2s, color 0.2s; }
+        .social-links a:hover { background: var(--blue); color: var(--white); }
+        .footer-col h4 { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 20px; letter-spacing: 0.5px; }
+        .footer-links { display: flex; flex-direction: column; gap: 10px; }
+        .footer-links a { font-size: 14px; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
+        .footer-links a:hover { color: var(--blue); }
+        .footer-contact-list { display: flex; flex-direction: column; gap: 12px; }
+        .footer-contact-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; list-style: none; }
+        .footer-contact-list i { color: var(--blue); margin-top: 3px; flex-shrink: 0; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 18px 0; text-align: center; font-size: 13px; color: rgba(255,255,255,0.4); }
+        .footer-bottom a { color: rgba(255,255,255,0.55); text-decoration: none; }
+        .footer-bottom a:hover { color: var(--blue); }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 1024px) {
+            .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 36px; }
+        }
+        @media (max-width: 768px) {
+            nav { display: none; }
+            nav.open { display: flex; flex-direction: column; align-items: flex-start; position: absolute; top: 72px; left: 0; width: 100%; background: var(--white); border-bottom: 1px solid var(--border); padding: 16px 24px; gap: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+            .nav-toggle { display: block; }
+            .btn-book { display: none; }
+            nav.open .btn-book { display: inline-block; }
+            .reviews-grid { grid-template-columns: 1fr; }
+            .cta-inner { flex-direction: column; text-align: center; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .stat-item + .stat-item { border-left: none; border-top: 1px solid var(--border); }
+        }
+    </style> -->
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header>
+    <div class="header-inner">
+        <a href="index.html" class="logo">Auto<span>Wash</span></a>
+        <button class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Toggle navigation">
+            <i class="fa fa-bars"></i>
+        </button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="location.html">Locations</a>
+            <a href="price.html">Pricing</a>
+            <a href="service.html">Services</a>
+            <a href="testimonial.html" class="active">Testimonials</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+            <!-- <a href="contact.html" class="btn-book">Book Now</a> -->
+        </nav>
+    </div>
+</header>
+
+<!-- ── HERO BANNER ── -->
+<div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+        <div class="breadcrumb-trail">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span class="current">Testimonials</span>
+        </div>
+        <h1>Customer Reviews</h1>
+        <p>Don't just take our word for it. Here's what our customers say about their AutoWash experience.</p>
+    </div>
+</div>
+
+<!-- ── FEATURED QUOTE BANNER (optional top banner per doc) ── -->
+<div class="featured-quote">
+    <div class="featured-quote-inner">
+        <div class="quote-mark">&ldquo;</div>
+        <blockquote>AutoWash completely transformed how I think about car care. The attention to detail, the friendly staff, and the results speak for themselves. My car has never looked this good — and I won't be going anywhere else.</blockquote>
+        <div class="featured-stars">★★★★★</div>
+        <div class="featured-attribution">
+            <span class="name">Tariq Mahmood</span>
+            <span class="role">Fleet Manager, Islamabad</span>
+        </div>
+    </div>
+</div>
+
+<!-- ── STATS STRIP ── -->
+<div class="stats-strip">
+    <div class="container">
+        <div class="stats-row">
+            <div class="stat-item">
+                <div class="stat-num">2,000+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">4.9</div>
+                <div class="stat-label">Average Rating</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">8,000+</div>
+                <div class="stat-label">Cars Serviced</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">98%</div>
+                <div class="stat-label">Satisfaction Rate</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ── REVIEWS GRID ── -->
+<section class="reviews-section">
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">Customer Reviews</span>
+            <h2 class="section-title">What Our Customers Say</h2>
+        </div>
+        <div class="reviews-grid">
+
+            <!-- Review 1 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-car-side"></i> Full Detail</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="review-text">"Excellent service and attention to detail. My car looks brand new every time I visit AutoWash. The full detail package is absolutely worth every rupee."</p>
+                <div class="review-meta">
+                    <div class="review-avatar">A</div>
+                    <div class="review-info">
+                        <strong>Ahmed Raza</strong>
+                        <span>Business Owner · Toyota Corolla</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-couch"></i> Interior Cleaning</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="review-text">"Fast, reliable, and professional. The interior cleaning service is outstanding — removed stains I honestly thought were permanent. Highly recommended."</p>
+                <div class="review-meta">
+                    <div class="review-avatar">U</div>
+                    <div class="review-info">
+                        <strong>Usman Ali</strong>
+                        <span>Driver · Honda Civic</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-star"></i> Exterior Wash</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i>
+                </div>
+                <p class="review-text">"Affordable pricing with great results. I visit every two weeks and the quality is consistent every single time. The staff is always friendly and professional."</p>
+                <div class="review-meta">
+                    <div class="review-avatar">H</div>
+                    <div class="review-info">
+                        <strong>Hassan Khan</strong>
+                        <span>Student · Suzuki Swift</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-cog"></i> Engine Cleaning</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="review-text">"Professional staff and high-quality service. I trust AutoWash with all my vehicles. The engine cleaning was done carefully with excellent results — very impressed."</p>
+                <div class="review-meta">
+                    <div class="review-avatar">B</div>
+                    <div class="review-info">
+                        <strong>Bilal Ahmed</strong>
+                        <span>Engineer · KIA Sportage</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-circle-notch"></i> Tyre Shine</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="review-text">"The tyre shine treatment made my car look like it just rolled out of a showroom. Combined with the exterior wash, the whole car was gleaming. Great value."</p>
+                <div class="review-meta">
+                    <div class="review-avatar">F</div>
+                    <div class="review-info">
+                        <strong>Farhan Iqbal</strong>
+                        <span>Sales Manager · Hyundai Tucson</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-star"></i> Full Detail</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="review-text">"Took my car for a full detail before selling it and the difference was night and day. The buyer was genuinely impressed. AutoWash added real value. Will be back!"</p>
+                <div class="review-meta">
+                    <div class="review-avatar">S</div>
+                    <div class="review-info">
+                        <strong>Sara Malik</strong>
+                        <span>Teacher · Toyota Prius</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 7 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-car-side"></i> Exterior Wash</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star empty"></i>
+                </div>
+                <p class="review-text">"Convenient location at Bahria Town and quick service. My car was ready in under 45 minutes looking spotless. Great for busy professionals who want quality without the wait."</p>
+                <div class="review-meta">
+                    <div class="review-avatar">K</div>
+                    <div class="review-info">
+                        <strong>Kamran Sheikh</strong>
+                        <span>Doctor · Honda HR-V</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 8 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-couch"></i> Interior Cleaning</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="review-text">"I brought in a car with a very messy interior — kids, mud, the works. AutoWash transformed it completely. The smell, the seats, the carpets — all perfect. Truly outstanding."</p>
+                <div class="review-meta">
+                    <div class="review-avatar">R</div>
+                    <div class="review-info">
+                        <strong>Rana Asif</strong>
+                        <span>Parent · Mitsubishi Outlander</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 9 -->
+            <div class="review-card">
+                <span class="service-tag"><i class="fa fa-star"></i> Full Detail</span>
+                <div class="review-stars">
+                    <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                </div>
+                <p class="review-text">"Run a small fleet of 6 vehicles and AutoWash handles them all. Consistent quality, fair pricing, and they're always on time. Best car care service in Rawalpindi, hands down."</p>
+                <div class="review-meta">
+                    <div class="review-avatar">T</div>
+                    <div class="review-info">
+                        <strong>Tariq Mahmood</strong>
+                        <span>Fleet Manager · Multiple Vehicles</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ── CTA BANNER ── -->
+<div class="cta-banner">
+    <div class="cta-inner">
+        <div class="cta-text">
+            <h2>Ready to Experience It Yourself?</h2>
+            <p>Join thousands of satisfied customers. Book your wash today at any of our 25+ locations.</p>
+        </div>
+        <a href="contact.html" class="btn-cta-blue">Book Now &rarr;</a>
+    </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">Auto<span>Wash</span></a>
+                <p class="footer-desc">Pakistan's trusted car wash and detailing service. Professional care for every vehicle, at every visit.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="location.html">Locations</a>
+                    <a href="price.html">Pricing</a>
+                    <a href="service.html">Services</a>
+                    <a href="testimonial.html">Testimonials</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fa fa-map-marker-alt"></i>Head Office, Bahria Town Phase 7, Rawalpindi, Pakistan</li>
+                    <li><i class="fa fa-phone-alt"></i>+92 345 67890</li>
+                    <li><i class="fa fa-envelope"></i>contact@autowash.com</li>
+                    <li><i class="fa fa-clock"></i>Mon – Sat: 8:00 AM – 9:00 PM</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our Branches</h4>
+                <div class="footer-links">
+                    <a href="location.html">Saddar Branch — Rawalpindi</a>
+                    <a href="location.html">Bahria Town — Phase 7</a>
+                    <a href="location.html">DHA Phase 2 — Islamabad</a>
+                    <a href="location.html">Commercial Market — Rawalpindi</a>
+                    <a href="location.html">View All Branches &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="container">
+            &copy; 2026 AutoWash. All rights reserved. &nbsp;|&nbsp;
+            <a href="#">Privacy Policy</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - AutoWash</title>
+    <meta name="description" content="Learn about AutoWash — Pakistan's trusted car wash and detailing service.">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+   
+   
+    <link rel="stylesheet" href="style.css">
+    <!-- <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --blue: #1A6EFF;
+            --blue-dark: #1455CC;
+            --blue-light: #EEF3FF;
+            --dark: #0D0D0D;
+            --dark-2: #1A1A1A;
+            --gray: #6B7280;
+            --gray-light: #F4F6FA;
+            --white: #FFFFFF;
+            --border: #E5E9F0;
+            --shadow: 0 4px 24px rgba(26,110,255,0.10);
+            --shadow-lg: 0 8px 40px rgba(26,110,255,0.18);
+        }
+
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Barlow', sans-serif; color: var(--dark); background: var(--white); font-size: 16px; line-height: 1.6; }
+
+        /* ── HEADER ── */
+        header {
+            position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+            background: var(--white); border-bottom: 1px solid var(--border);
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .header-inner {
+            max-width: 1200px; margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 24px; height: 72px;
+        }
+        .logo { font-family: 'Bebas Neue', sans-serif; font-size: 32px; letter-spacing: 2px; color: var(--dark); text-decoration: none; }
+        .logo span { color: var(--blue); }
+        nav { display: flex; align-items: center; gap: 4px; }
+        nav a { font-size: 14px; font-weight: 600; color: var(--dark); text-decoration: none; padding: 6px 12px; border-radius: 6px; transition: color 0.2s, background 0.2s; letter-spacing: 0.3px; }
+        nav a:hover { color: var(--blue); background: var(--blue-light); }
+        nav a.active { color: var(--blue); }
+        .btn-book { margin-left: 12px; background: var(--blue); color: var(--white); border: none; padding: 10px 22px; border-radius: 8px; font-family: 'Barlow', sans-serif; font-size: 14px; font-weight: 700; cursor: pointer; text-decoration: none; letter-spacing: 0.5px; transition: background 0.2s, transform 0.15s; display: inline-block; }
+        .btn-book:hover { background: var(--blue-dark); transform: scale(1.02); }
+        .nav-toggle { display: none; background: none; border: none; font-size: 22px; cursor: pointer; color: var(--dark); }
+
+        /* ── HERO BANNER ── */
+        .page-hero {
+            margin-top: 72px; position: relative; min-height: 400px;
+            display: flex; align-items: center;
+            background: linear-gradient(135deg, #0D0D0D 0%, #1A2540 100%); overflow: hidden;
+        }
+        .page-hero-bg { position: absolute; inset: 0; background: url('img/about.jpg') center/cover no-repeat; opacity: 0.30; }
+        .page-hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(13,13,13,0.88) 40%, rgba(13,13,13,0.45) 100%); }
+        .page-hero-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 72px 24px; }
+        .breadcrumb-trail { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+        .breadcrumb-trail a { font-size: 13px; color: rgba(255,255,255,0.55); text-decoration: none; transition: color 0.2s; }
+        .breadcrumb-trail a:hover { color: var(--blue); }
+        .breadcrumb-trail span { font-size: 13px; color: rgba(255,255,255,0.35); }
+        .breadcrumb-trail .current { font-size: 13px; color: var(--blue); font-weight: 600; }
+        .page-hero h1 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(42px, 6vw, 72px); letter-spacing: 2px; color: var(--white); line-height: 1; margin-bottom: 16px; }
+        .page-hero p { font-size: 17px; color: rgba(255,255,255,0.75); max-width: 520px; line-height: 1.7; }
+
+        /* ── SHARED ── */
+        section { padding: 80px 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .section-label { font-size: 13px; font-weight: 700; letter-spacing: 3px; color: var(--blue); text-transform: uppercase; margin-bottom: 12px; display: block; }
+        .section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(30px, 4vw, 44px); letter-spacing: 1.5px; color: var(--dark); line-height: 1.1; }
+        .section-header { margin-bottom: 52px; }
+        .section-header.center { text-align: center; }
+
+        /* ── COMPANY STORY ── */
+        .story { background: var(--white); }
+        .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+        .story-img { position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 4/3; background: var(--gray-light); }
+        .story-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .story-img-badge {
+            position: absolute; bottom: 24px; left: 24px;
+            background: var(--blue); color: var(--white);
+            border-radius: 12px; padding: 16px 20px;
+            display: flex; align-items: center; gap: 12px;
+            box-shadow: var(--shadow-lg);
+        }
+        .story-img-badge .badge-num { font-family: 'Bebas Neue', sans-serif; font-size: 36px; letter-spacing: 1px; line-height: 1; }
+        .story-img-badge .badge-text { font-size: 13px; font-weight: 600; line-height: 1.4; opacity: 0.9; }
+        .story-text { display: flex; flex-direction: column; gap: 20px; }
+        .story-text p { font-size: 16px; color: var(--gray); line-height: 1.75; }
+        .story-checklist { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+        .story-checklist li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; font-weight: 500; color: var(--dark); }
+        .story-checklist i { color: var(--blue); margin-top: 3px; flex-shrink: 0; }
+        .btn-primary { background: var(--blue); color: var(--white); padding: 13px 28px; border-radius: 8px; font-weight: 700; font-size: 15px; text-decoration: none; display: inline-block; transition: background 0.2s, transform 0.15s; margin-top: 8px; }
+        .btn-primary:hover { background: var(--blue-dark); transform: scale(1.02); }
+
+        /* ── MISSION & VALUES ── */
+        .mission { background: var(--gray-light); }
+        .mission-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+        .mission-statement { background: var(--blue); border-radius: 16px; padding: 48px 40px; color: var(--white); }
+        .mission-statement .section-label { color: rgba(255,255,255,0.7); }
+        .mission-statement .section-title { color: var(--white); margin-bottom: 20px; }
+        .mission-statement p { font-size: 16px; line-height: 1.75; color: rgba(255,255,255,0.85); }
+        .values-list { display: flex; flex-direction: column; gap: 24px; }
+        .value-item { background: var(--white); border-radius: 12px; padding: 28px 24px; border: 1px solid var(--border); display: flex; gap: 18px; align-items: flex-start; transition: box-shadow 0.25s, transform 0.25s; }
+        .value-item:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+        .value-icon { width: 48px; height: 48px; background: var(--blue-light); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; color: var(--blue); flex-shrink: 0; }
+        .value-text h4 { font-size: 17px; font-weight: 700; color: var(--dark); margin-bottom: 6px; }
+        .value-text p { font-size: 14px; color: var(--gray); line-height: 1.65; }
+
+        /* ── TEAM ── */
+        .team { background: var(--white); }
+        .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+        .team-card { border-radius: 14px; overflow: hidden; border: 1px solid var(--border); transition: box-shadow 0.25s, transform 0.25s; background: var(--white); }
+        .team-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+        .team-photo { width: 100%; aspect-ratio: 3/4; background: var(--gray-light); overflow: hidden; position: relative; }
+        .team-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
+        .team-card:hover .team-photo img { transform: scale(1.04); }
+        .team-photo-placeholder { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: var(--blue); background: var(--blue-light); }
+        .team-photo-placeholder i { font-size: 52px; opacity: 0.5; }
+        .team-info { padding: 22px 20px; }
+        .team-info h3 { font-size: 18px; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
+        .team-info .role { font-size: 14px; color: var(--blue); font-weight: 600; margin-bottom: 12px; display: block; }
+        .team-socials { display: flex; gap: 8px; }
+        .team-socials a { width: 32px; height: 32px; border-radius: 6px; background: var(--gray-light); display: flex; align-items: center; justify-content: center; color: var(--gray); font-size: 13px; text-decoration: none; transition: background 0.2s, color 0.2s; }
+        .team-socials a:hover { background: var(--blue); color: var(--white); }
+
+        /* ── FOOTER ── */
+        footer { background: var(--dark-2); padding: 64px 0 0; color: rgba(255,255,255,0.75); }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 48px; padding-bottom: 56px; }
+        .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 30px; color: var(--white); letter-spacing: 2px; text-decoration: none; display: inline-block; margin-bottom: 14px; }
+        .footer-logo span { color: var(--blue); }
+        .footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+        .social-links { display: flex; gap: 10px; }
+        .social-links a { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.7); font-size: 14px; text-decoration: none; transition: background 0.2s, color 0.2s; }
+        .social-links a:hover { background: var(--blue); color: var(--white); }
+        .footer-col h4 { font-size: 15px; font-weight: 700; color: var(--white); margin-bottom: 20px; letter-spacing: 0.5px; }
+        .footer-links { display: flex; flex-direction: column; gap: 10px; }
+        .footer-links a { font-size: 14px; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s; }
+        .footer-links a:hover { color: var(--blue); }
+        .footer-contact-list { display: flex; flex-direction: column; gap: 12px; }
+        .footer-contact-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; list-style: none; }
+        .footer-contact-list i { color: var(--blue); margin-top: 3px; flex-shrink: 0; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 18px 0; text-align: center; font-size: 13px; color: rgba(255,255,255,0.4); }
+        .footer-bottom a { color: rgba(255,255,255,0.55); text-decoration: none; }
+        .footer-bottom a:hover { color: var(--blue); }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 1024px) {
+            .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 36px; }
+        }
+        @media (max-width: 768px) {
+            nav { display: none; }
+            nav.open { display: flex; flex-direction: column; align-items: flex-start; position: absolute; top: 72px; left: 0; width: 100%; background: var(--white); border-bottom: 1px solid var(--border); padding: 16px 24px; gap: 8px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+            .nav-toggle { display: block; }
+            .btn-book { display: none; }
+            nav.open .btn-book { display: inline-block; }
+            .story-grid, .mission-grid { grid-template-columns: 1fr; gap: 40px; }
+            .team-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+        }
+        @media (max-width: 540px) {
+            .team-grid { grid-template-columns: 1fr; }
+        }
+    </style> -->
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header>
+    <div class="header-inner">
+        <a href="index.html" class="logo">Auto<span>Wash</span></a>
+        <button class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Toggle navigation">
+            <i class="fa fa-bars"></i>
+        </button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="location.html">Locations</a>
+            <a href="price.html">Pricing</a>
+            <a href="service.html">Services</a>
+            <a href="testimonial.html">Testimonials</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+            <!-- <a href="contact.html" class="btn-book">Book Now</a> -->
+        </nav>
+    </div>
+</header>
+
+<!-- ── HERO BANNER ── -->
+<div class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+        <div class="breadcrumb-trail">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span class="current">About</span>
+        </div>
+        <h1>About AutoWash</h1>
+        <p>Our story, our mission, and the people behind Pakistan's most trusted car wash and detailing service.</p>
+    </div>
+</div>
+
+<!-- ── COMPANY HISTORY & FOUNDING STORY ── -->
+<section class="story">
+    <div class="container">
+        <div class="story-grid">
+            <div class="story-img">
+                <img src="img/About.jfif" alt="AutoWash team at work">
+                <div class="story-img-badge">
+                    <span class="badge-num">10+</span>
+                    <span class="badge-text">Years of<br>Excellence</span>
+                </div>
+            </div>
+            <div class="story-text">
+                <div>
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">From a Single Bay to 25+ Locations</h2>
+                </div>
+                <p>AutoWash was founded in 2014 with a single service bay in Rawalpindi and a straightforward goal: to give every vehicle the care it deserves. What started as a small, family-run operation quickly earned a reputation for quality, honesty, and a genuine passion for clean cars.</p>
+                <p>Over the past decade, we've grown into one of Pakistan's most trusted car wash and detailing brands, now operating 25+ service points across Rawalpindi and Islamabad. Through every stage of growth, our founding values have never changed — precision workmanship, premium products, and a customer-first attitude.</p>
+                <ul class="story-checklist">
+                    <li><i class="fa fa-circle-check"></i> Founded in 2014 in Rawalpindi</li>
+                    <li><i class="fa fa-circle-check"></i> Grown to 25+ branches across twin cities</li>
+                    <li><i class="fa fa-circle-check"></i> Over 8,000 vehicles serviced to date</li>
+                    <li><i class="fa fa-circle-check"></i> Trusted by 2,000+ satisfied customers</li>
+                </ul>
+                <a href="service.html" class="btn-primary">Explore Our Services</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── MISSION & VALUES ── -->
+<section class="mission">
+    <div class="container">
+        <div class="mission-grid">
+            <div class="mission-statement">
+                <span class="section-label">Our Mission</span>
+                <h2 class="section-title">Delivering Excellence,<br>Every Single Visit</h2>
+                <p>Our mission is simple: to deliver consistently outstanding car care that leaves every customer completely satisfied. We believe a clean car is more than an aesthetic choice — it's a reflection of pride, professionalism, and respect for your investment.</p>
+                <br>
+                <p>We achieve this by combining skilled technicians, premium products, eco-conscious practices, and a commitment to continuous improvement in everything we do.</p>
+            </div>
+            <div class="values-list">
+                <div class="value-item">
+                    <div class="value-icon"><i class="fa fa-medal"></i></div>
+                    <div class="value-text">
+                        <h4>Quality First</h4>
+                        <p>We never cut corners. Every service is carried out to the highest standard, using only premium-grade, vehicle-safe products.</p>
+                    </div>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fa fa-leaf"></i></div>
+                    <div class="value-text">
+                        <h4>Eco-Conscious</h4>
+                        <p>We are committed to minimising our environmental footprint through biodegradable products and water-efficient processes.</p>
+                    </div>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fa fa-handshake"></i></div>
+                    <div class="value-text">
+                        <h4>Customer Trust</h4>
+                        <p>Transparency and honesty underpin every interaction. We treat each customer as a long-term partner, not a one-time transaction.</p>
+                    </div>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fa fa-rocket"></i></div>
+                    <div class="value-text">
+                        <h4>Continuous Improvement</h4>
+                        <p>We invest in training, technology, and feedback to constantly raise the bar for what professional car care looks like.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── TEAM MEMBERS: 3-column photo card grid ── -->
+<section class="team">
+    <div class="container">
+        <div class="section-header center">
+            <span class="section-label">Our People</span>
+            <h2 class="section-title">Meet the Team</h2>
+        </div>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="img/member2.png" alt="Ali Khan" onerror="this.parentElement.innerHTML='<div class=\'team-photo-placeholder\'><i class=\'fa fa-user\'></i></div>'">
+                </div>
+                <div class="team-info">
+                    <h3>Ali Khan</h3>
+                    <span class="role">Senior Detailer</span>
+                    <div class="team-socials">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="img/member3.png" alt="Usman Raza" onerror="this.parentElement.innerHTML='<div class=\'team-photo-placeholder\'><i class=\'fa fa-user\'></i></div>'">
+                </div>
+                <div class="team-info">
+                    <h3>Usman Raza</h3>
+                    <span class="role">Car Care Specialist</span>
+                    <div class="team-socials">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="img/member4.png" alt="Hassan Ahmed" onerror="this.parentElement.innerHTML='<div class=\'team-photo-placeholder\'><i class=\'fa fa-user\'></i></div>'">
+                </div>
+                <div class="team-info">
+                    <h3>Hassan Ahmed</h3>
+                    <span class="role">Interior Expert</span>
+                    <div class="team-socials">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="img/member6.png" alt="Bilal Sheikh" onerror="this.parentElement.innerHTML='<div class=\'team-photo-placeholder\'><i class=\'fa fa-user\'></i></div>'">
+                </div>
+                <div class="team-info">
+                    <h3>Bilal Sheikh</h3>
+                    <span class="role">Wash Specialist</span>
+                    <div class="team-socials">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="img/female1.jfif" alt="Sara Malik" onerror="this.parentElement.innerHTML='<div class=\'team-photo-placeholder\'><i class=\'fa fa-user\'></i></div>'">
+                </div>
+                <div class="team-info">
+                    <h3>Sara Malik</h3>
+                    <span class="role">Customer Relations</span>
+                    <div class="team-socials">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo">
+                    <img src="img/member1.jfif" alt="Kamran Iqbal" onerror="this.parentElement.innerHTML='<div class=\'team-photo-placeholder\'><i class=\'fa fa-user\'></i></div>'">
+                </div>
+                <div class="team-info">
+                    <h3>Kamran Iqbal</h3>
+                    <span class="role">Engine Cleaning Expert</span>
+                    <div class="team-socials">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">Auto<span>Wash</span></a>
+                <p class="footer-desc">Pakistan's trusted car wash and detailing service. Professional care for every vehicle, at every visit.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="location.html">Locations</a>
+                    <a href="price.html">Pricing</a>
+                    <a href="service.html">Services</a>
+                    <a href="testimonial.html">Testimonials</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fa fa-map-marker-alt"></i>Head Office, Bahria Town Phase 7, Rawalpindi, Pakistan</li>
+                    <li><i class="fa fa-phone-alt"></i>+92 345 67890</li>
+                    <li><i class="fa fa-envelope"></i>contact@autowash.com</li>
+                    <li><i class="fa fa-clock"></i>Mon – Sat: 8:00 AM – 9:00 PM</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our Branches</h4>
+                <div class="footer-links">
+                    <a href="location.html">Saddar Branch — Rawalpindi</a>
+                    <a href="location.html">Bahria Town — Phase 7</a>
+                    <a href="location.html">DHA Phase 2 — Islamabad</a>
+                    <a href="location.html">Commercial Market — Rawalpindi</a>
+                    <a href="location.html">View All Branches &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="container">
+            &copy; 2026 AutoWash. All rights reserved. &nbsp;|&nbsp;
+            <a href="#">Privacy Policy</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
